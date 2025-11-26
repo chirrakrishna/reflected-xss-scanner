@@ -65,7 +65,7 @@ python scanner.py --url "http://127.0.0.1:5000/test" --params q --method GET
 - No unnecessary complexity
 
 ## Time Spent
-Total time spent on this assignment: **5-6 hours** including coding, testing with the local vulnerable app, and writing the documentation.
+Total time spent on this assignment: **7-8 hours** including coding, testing with the local vulnerable app, and writing the documentation.
 
 ## Context-wise Payload Logic 
 The PayloadGenerator selects payloads based on where the input lands in the HTML page.
