@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Scan Report</title></head><body>
+    <h1>Reflected XSS Scan Report</h1>
+    <p>Generated: 2025-11-26T09:06:34.020465Z</p>
+    
+        <table border="1" cellpadding="6" cellspacing="0">
+          <thead><tr><th>Param</th><th>Context</th><th>Payload</th><th>Marker</th><th>Snippet</th><th>Request URL</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>q</td>
+              <td>text</td>
+              <td><pre>&lt;script&gt;window.MMqITbz=1&lt;/script&gt;</pre></td>
+              <td>MMqITbz</td>
+              <td>&lt;h1&gt;You sent: &lt;script&gt;window.MMqITbz=1&lt;/script&gt;&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%3Cscript%3Ewindow.MMqITbz%3D1%3C%2Fscript%3E</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>text</td>
+              <td><pre>&lt;b&gt;MMqITbz&lt;/b&gt;</pre></td>
+              <td>MMqITbz</td>
+              <td>&lt;h1&gt;You sent: &lt;b&gt;MMqITbz&lt;/b&gt;&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%3Cb%3EMMqITbz%3C%2Fb%3E</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>text</td>
+              <td><pre>&lt;!--MMqITbz--&gt;MMqITbz</pre></td>
+              <td>MMqITbz</td>
+              <td>&lt;h1&gt;You sent: &lt;!--MMqITbz--&gt;MMqITbz&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%3C%21--MMqITbz--%3EMMqITbz</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-value</td>
+              <td><pre>&quot; onmouseover=&quot;window.MxQIGMs=1&quot; x=&quot;</pre></td>
+              <td>MxQIGMs</td>
+              <td>&lt;h1&gt;You sent: &quot; onmouseover=&quot;window.MxQIGMs=1&quot; x=&quot;&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%22+onmouseover%3D%22window.MxQIGMs%3D1%22+x%3D%22</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-value</td>
+              <td><pre>&#x27; onerror=&#x27;window.MxQIGMs=1&#x27; x=&#x27;</pre></td>
+              <td>MxQIGMs</td>
+              <td>&lt;h1&gt;You sent: &#x27; onerror=&#x27;window.MxQIGMs=1&#x27; x=&#x27;&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%27+onerror%3D%27window.MxQIGMs%3D1%27+x%3D%27</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-value</td>
+              <td><pre>&#x27;;alert(&#x27;MxQIGMs&#x27;);//</pre></td>
+              <td>MxQIGMs</td>
+              <td>&lt;h1&gt;You sent: &#x27;;alert(&#x27;MxQIGMs&#x27;);//&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=%27%3Balert%28%27MxQIGMs%27%29%3B%2F%2F</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-name</td>
+              <td><pre>MGiFdSi=1</pre></td>
+              <td>MGiFdSi</td>
+              <td>&lt;h1&gt;You sent: MGiFdSi=1&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=MGiFdSi%3D1</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-name</td>
+              <td><pre>MGiFdSi onclick=alert(1)</pre></td>
+              <td>MGiFdSi</td>
+              <td>&lt;h1&gt;You sent: MGiFdSi onclick=alert(1)&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=MGiFdSi+onclick%3Dalert%281%29</td>
+            </tr>
+            
+            <tr>
+              <td>q</td>
+              <td>attr-name</td>
+              <td><pre>MGiFdSi=&#x27;x&#x27; onclick=window.MGiFdSi=1</pre></td>
+              <td>MGiFdSi</td>
+              <td>&lt;h1&gt;You sent: MGiFdSi=&#x27;x&#x27; onclick=window.MGiFdSi=1&lt;/h1&gt;</td>
+              <td>http://127.0.0.1:5000/test?q=MGiFdSi%3D%27x%27+onclick%3Dwindow.MGiFdSi%3D1</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    </body></html>
