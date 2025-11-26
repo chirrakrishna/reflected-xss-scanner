@@ -64,3 +64,17 @@ python scanner.py --url "http://127.0.0.1:5000/test" --params q --method GET
 - Marker-based detection
 - No unnecessary complexity
 
+## Time Spent
+Total time spent on this assignment: **5-6 hours** including coding, testing with the local vulnerable app, and writing the documentation.
+
+## Context-wise Payload Logic 
+The PayloadGenerator selects payloads based on where the input lands in the HTML page.
+
+- **text context:** payload is injected directly inside text, so it uses a simple script tag.
+- **attr-value context:** payload breaks out of quotes, then injects JavaScript.
+- **attr-name context:** payload breaks the attribute name and adds an event handler like onmouseover.
+
+Each payload contains a unique marker so the scanner can track reflections.
+
+### 4. View the report
+Open the generated `report.html` file to see the reflections.
